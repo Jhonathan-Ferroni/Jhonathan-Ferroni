@@ -46,8 +46,6 @@ Além do foco no backend, possuo conhecimentos em <b>React</b> e JavaScript, o q
 
 ---
 
-<img align="right" height="170em" src="https://media.giphy.com/media/26BRuo6sLetdllPAQ/giphy.gif"/>
-
 # 💻 Perfil Técnico
 
 - 🚀 **Backend com .NET:** Criação de APIs REST eficientes utilizando ASP.NET Core (MVC e Minimal APIs), Entity Framework Core e segurança via JWT.
